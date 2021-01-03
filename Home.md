@@ -10,13 +10,16 @@ Welcome to the Housing_Server wiki!
 
 ✔️✔️ 로그인 ✔️✔️
 
+
 📌 [로그인]()
 
 📌 [회원가입]()
 
 
+
 ✔️✔️ 홈 ✔️✔️
  
+
 📌 [소통하기 전체리스트](https://github.com/teamHousing/Housing_Server/wiki/communication)
 
 📌 [소통하기 문의 상세보기]()
@@ -30,12 +33,15 @@ Welcome to the Housing_Server wiki!
 📌 [소통하기 약속 시간 변경]()
 
 
+
 ✔️✔️ 캘린더 ✔️✔️
+
 
 📌 [캘린더 불러오기]()
 
 
 ✔️✔️ 우리집 소식 ✔️✔️
+
 
 📌 [프로필, 공지사항]()
 
@@ -45,6 +51,7 @@ Welcome to the Housing_Server wiki!
 
 
 ✔️✔️ 인증번호 ✔️✔️
+
 
 📌 [난수생성]()
 ###
