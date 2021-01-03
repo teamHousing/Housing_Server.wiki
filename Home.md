@@ -7,6 +7,6 @@ Welcome to the Housing_Server wiki!
 | ERD |
 | ----------------------------------------------------------------------------------------- |
 
-✔️✔️ Home 화면 ✔️✔️
- 📌 [배너 이미지](https://github.com/teamHousing/Housing_Server/wiki/communication)
+✔️✔️ 홈 화면 ✔️✔️
+ 📌 [Communication](https://github.com/teamHousing/Housing_Server/wiki/communication)
 ###
