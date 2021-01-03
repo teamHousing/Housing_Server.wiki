@@ -1,6 +1,6 @@
 Welcome to the Housing_Server wiki!
 
-**👉👉 Base URL :
+**👉👉 Base URL : 3.34.74.249
 
 ###
 
