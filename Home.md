@@ -8,7 +8,27 @@ Welcome to the Housing_Server wiki!
 | ----------------------------------------------------------------------------------------- |
 ![image](https://user-images.githubusercontent.com/57162257/103473263-11191d80-4dda-11eb-902f-14ad13755573.png)
 
-✔️✔️ 홈 화면 ✔️✔️
+✔️✔️ 로그인 ✔️✔️
+📌 [로그인]()
+📌 [회원가입]()
+
+✔️✔️ 홈 ✔️✔️
  
-📌 [Communication](https://github.com/teamHousing/Housing_Server/wiki/communication)
+📌 [소통하기 전체리스트](https://github.com/teamHousing/Housing_Server/wiki/communication)
+📌 [소통하기 문의 상세보기]()
+📌 [소통하기 문의 작성]()
+📌 [소통하기 문의 약속희망 시간 리스트]()
+📌 [소통하기 문의 약속 확정]()
+📌 [소통하기 약속 시간 변경]()
+
+✔️✔️ 캘린더 ✔️✔️
+📌 [캘린더 불러오기]()
+
+✔️✔️ 우리집 소식 ✔️✔️
+📌 [프로필, 공지사항]()
+📌 [공지사항 상세보기]()
+📌 [공지사항 작성]()
+
+✔️✔️ 인증번호 ✔️✔️
+📌 [난수생성]()
 ###
