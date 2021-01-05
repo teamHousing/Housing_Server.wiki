@@ -14,6 +14,7 @@ Welcome to the Housing_Server wiki!
 📌 [로그인]()
 
 📌 [집주인 회원가입]()
+
 📌 [자취생 회원가입]()
 
 ###
