@@ -25,7 +25,7 @@ Welcome to the Housing_Server wiki!
 
 📌 [소통하기 문의 상세보기](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
 
-📌 [소통하기 문의 작성]()
+📌 [소통하기 문의 작성](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EB%AC%B8%EC%9D%98-%EC%9E%91%EC%84%B1)
 
 📌 [소통하기 문의 약속희망 시간 리스트]()
 
