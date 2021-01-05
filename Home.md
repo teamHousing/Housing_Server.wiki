@@ -13,7 +13,7 @@ Welcome to the Housing_Server wiki!
 
 📌 [로그인]()
 
-📌 [집주인 회원가입]()
+📌 [집주인 회원가입](https://github.com/teamHousing/Housing_Server.wiki.git)
 
 📌 [자취생 회원가입]()
 
