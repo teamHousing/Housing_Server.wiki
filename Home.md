@@ -31,9 +31,11 @@ Welcome to the Housing_Server wiki!
 
 📌 [소통하기 문의 약속 확정](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%95%BD%EC%86%8D%EC%8B%9C%EA%B0%84-%ED%99%95%EC%A0%95)
 
-📌 [소통하기 약속 시간 수정요청하기]()
+📌 [소통하기 약속 시간 수정요청하기](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%9D%BC%EC%A0%95-%EC%88%98%EC%A0%95%EC%9A%94%EC%B2%AD)
 
 📌 [소통하기 약속 시간 수정하기](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%95%BD%EC%86%8D%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
+
+📌 [소통하기 약속 해결완료] ()
 
 ###
 ✔️✔️ 캘린더 ✔️✔️
