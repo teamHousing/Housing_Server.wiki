@@ -57,5 +57,5 @@ Welcome to the Housing_Server wiki!
 ✔️✔️ 인증번호 ✔️✔️
 
 
-📌 [난수생성(구현중...)]()
+📌 [인증번호 생성(구현중...)](https://github.com/teamHousing/Housing_Server/wiki/%EC%9D%B8%EC%A6%9D%EB%B2%88%ED%98%B8-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
 ###
