@@ -49,7 +49,7 @@ Welcome to the Housing_Server wiki!
 
 📌 [프로필, 공지사항(구현중...)](https://github.com/teamHousing/Housing_Server/wiki/%ED%94%84%EB%A1%9C%ED%95%84,-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD)
 
-📌 [공지사항 상세보기(구현중...)]()
+📌 [공지사항 상세보기(구현중...)](https://github.com/teamHousing/Housing_Server/wiki/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
 
 📌 [공지사항 작성(구현중...)]()
 
