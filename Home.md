@@ -39,9 +39,9 @@ Welcome to the Housing_Server wiki!
 
 📌 [캘린더 월 선택 불러오기](https://github.com/teamHousing/Housing_Server/wiki/%EC%BA%98%EB%A6%B0%EB%8D%94-%EC%9B%94-%EC%84%A0%ED%83%9D-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 
-📌 [캘린더 공지사항 상세보기]()
+📌 [캘린더 공지사항 상세보기](https://github.com/teamHousing/Housing_Server/wiki/%EC%BA%98%EB%A6%B0%EB%8D%94-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
 
-📌 [캘린더 약속문의 상세보기]()
+📌 [캘린더 약속일정 상세보기](https://github.com/teamHousing/Housing_Server/wiki/%EC%BA%98%EB%A6%B0%EB%8D%94-%EC%95%BD%EC%86%8D%EC%9D%BC%EC%A0%95-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
 
 ###
 ✔️✔️ 우리집 소식 ✔️✔️
