@@ -19,7 +19,7 @@ Welcome to the Housing_Server wiki!
 ✔️✔️ 홈 ✔️✔️
  
 
-📌 [소통하기 전체리스트](https://github.com/teamHousing/Housing_Server/wiki/communication)
+📌 [소통하기 전체리스트](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%A0%84%EC%B2%B4%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 
 📌 [소통하기 문의 상세보기]()
 
