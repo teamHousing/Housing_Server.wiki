@@ -6,7 +6,7 @@ Welcome to the Housing_Server wiki!
 
 | ERD |
 | ----------------------------------------------------------------------------------------- |
-![image](https://user-images.githubusercontent.com/57162257/103473263-11191d80-4dda-11eb-902f-14ad13755573.png)
+![image](https://user-images.githubusercontent.com/57162257/103644770-3ce30180-4f9a-11eb-9376-5b9a0453c7c4.png)
 
 ✔️✔️ 로그인 ✔️✔️
 
