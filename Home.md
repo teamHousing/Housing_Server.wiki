@@ -26,7 +26,7 @@ Welcome to the Housing_Server wiki!
 📌 [소통하기 전체리스트](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%A0%84%EC%B2%B4%EB%A6%AC%EC%8A%A4%ED%8A%B8)[현종-구현완료]
 
 
-📌 [소통하기 집 호수 리스트]()
+📌 [소통하기 집 호수 리스트](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0-%EC%A7%91-%ED%98%B8%EC%88%98-%EB%A6%AC%EC%8A%A4%ED%8A%B8)[현종 - 구현완료]
 
 
 📌 [소통하기 문의 상세보기](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)[현종-구현완료]
