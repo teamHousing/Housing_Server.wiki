@@ -32,24 +32,24 @@ Welcome to the Housing_Server wiki!
 📌 [소통하기 문의 상세보기](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)[현종-구현완료]
 
 
-📌 [소통하기 문의 작성](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EB%AC%B8%EC%9D%98-%EC%9E%91%EC%84%B1)[현종-구현완료]
+📌 [소통하기 문의 작성(자취생)](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EB%AC%B8%EC%9D%98-%EC%9E%91%EC%84%B1)[현종-구현완료]
 
-📌 [소통하기 약속시간 등록](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%95%BD%EC%86%8D%EC%8B%9C%EA%B0%84%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)[현종-구현완료]
+📌 [소통하기 약속시간 등록(자취생)](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%95%BD%EC%86%8D%EC%8B%9C%EA%B0%84%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)[현종-구현완료]
 
 
 📌 [소통하기 문의 약속희망 시간 리스트](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%95%BD%EC%86%8D%ED%9D%AC%EB%A7%9D%EC%8B%9C%EA%B0%84-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)[현종-구현완료]
 
 
-📌 [소통하기 문의 약속 확정](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%95%BD%EC%86%8D%EC%8B%9C%EA%B0%84-%ED%99%95%EC%A0%95)[현종-구현완료]
+📌 [소통하기 문의 약속 확정(집주인)](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%95%BD%EC%86%8D%EC%8B%9C%EA%B0%84-%ED%99%95%EC%A0%95)[현종-구현완료]
 
 
-📌 [소통하기 약속 시간 수정요청하기](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%9D%BC%EC%A0%95-%EC%88%98%EC%A0%95%EC%9A%94%EC%B2%AD)[현종-구현완료]
+📌 [소통하기 약속 시간 수정요청하기(집주인)](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%9D%BC%EC%A0%95-%EC%88%98%EC%A0%95%EC%9A%94%EC%B2%AD)[현종-구현완료]
 
 
-📌 [소통하기 약속 시간 수정하기](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%95%BD%EC%86%8D%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)[현종-구현완료]
+📌 [소통하기 약속 시간 수정하기(자취생)](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%95%BD%EC%86%8D%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)[현종-구현완료]
 
 
-📌 [소통하기 약속 해결완료](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%ED%95%B4%EA%B2%B0%EC%99%84%EB%A3%8C)[현종-구현완료]
+📌 [소통하기 약속 해결완료(자취생)](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%ED%95%B4%EA%B2%B0%EC%99%84%EB%A3%8C)[현종-구현완료]
 
 
 ###
