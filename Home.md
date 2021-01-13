@@ -33,7 +33,7 @@ Welcome to the Housing_Server wiki!
 
 📌 [소통하기 문의 상세보기](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)[현종-구현완료]
 
-📌 [소통하기 문의 작성 이미지(자취생)]()[현종-구현완료]
+📌 [소통하기 문의 작성 이미지(자취생)](https://github.com/teamHousing/Housing_Server/wiki/%EC%95%BD%EC%86%8D%ED%95%98%EA%B8%B0-%EB%AC%B8%EC%9D%98%EC%82%AC%ED%95%AD%EB%93%B1%EB%A1%9D-%EC%9D%B4%EB%AF%B8%EC%A7%80)[현종-구현완료]
 
 📌 [소통하기 문의 작성(자취생)](https://github.com/teamHousing/Housing_Server/wiki/%EC%86%8C%ED%86%B5%ED%95%98%EA%B8%B0---%EB%AC%B8%EC%9D%98-%EC%9E%91%EC%84%B1)[현종-구현완료]
 
