@@ -78,8 +78,7 @@ Welcome to the Housing_Server wiki!
 
 📌 [공지사항 작성](https://github.com/teamHousing/Housing_Server/wiki/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)[현종-구현완료]
 
-📌 [공지사항 삭제(집주인)]
-(https://github.com/teamHousing/Housing_Server/wiki/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EA%B3%B5%EC%A7%80%EC%82%AD%EC%A0%9C) [현종-작성중]
+📌 [공지사항 삭제(집주인)](https://github.com/teamHousing/Housing_Server/wiki/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EA%B3%B5%EC%A7%80%EC%82%AD%EC%A0%9C) [현종-작성중]
 
 ###
 ✔️✔️ 인증번호 ✔️✔️
